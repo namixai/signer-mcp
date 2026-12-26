@@ -1,5 +1,7 @@
 # @usenami/signer-mcp
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-namixai-signer-mcp-945beae6/badge.svg)](https://www.tensorblock.co/mcp/servers/github-namixai-signer-mcp-945beae6)
+
 > Sign CEX orders from any MCP-aware AI agent — the signing secret never leaves the AWS Nitro Enclave.
 
 `signer-mcp` is the public face of [Usenami Signer](https://usenami.io/signer). It gives Claude Desktop, Cursor, ElizaOS, and any other MCP-aware client a six-tool surface for trading real CEX/DEX perp accounts (Binance, OKX, Asterdex, KuCoin, Bybit, Hyperliquid) without the signing secret ever entering the agent's process — or yours.
